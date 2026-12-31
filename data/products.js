@@ -18,11 +18,11 @@ export const categories = [
   {
     id: "gloves",
     slug: "medical-gloves",
-    name: "Medical Gloves",
+    name: "Gloves",
     shortName: "Gloves",
     description:
       "Protective gloves suitable for healthcare and hygiene applications.",
-    image: "/images/products/gloves/main.png",
+    image: "/images/products/gloves/nitrile-gloves.jpg",
   },
   {
     id: "bandages",
@@ -122,7 +122,7 @@ export const products = [
       "Boxed quantities available for bulk procurement. Pack configurations shared on enquiry.",
     moq: "Available on enquiry — bulk supply supported",
   },
-   {
+  {
     id: 3,
     slug: "nitrile-gloves",
     name: "Nitrile Examination Gloves",
@@ -202,7 +202,7 @@ export const products = [
     packaging: "Individual and multi-pack options available on enquiry.",
     moq: "Available on enquiry",
   },
- 
+
   {
     id: 6,
     slug: "disposable-medical-gloves",
