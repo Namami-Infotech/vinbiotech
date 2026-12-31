@@ -122,32 +122,32 @@ export const products = [
       "Boxed quantities available for bulk procurement. Pack configurations shared on enquiry.",
     moq: "Available on enquiry — bulk supply supported",
   },
-  {
+   {
     id: 3,
-    slug: "disposable-medical-gloves",
-    name: "Disposable Medical Gloves",
+    slug: "nitrile-gloves",
+    name: "Nitrile Examination Gloves",
     category: "Medical Gloves",
     categorySlug: "medical-gloves",
     featured: true,
     shortDescription:
-      "Protective disposable gloves for healthcare, hygiene and examination applications.",
+      "Powder-free blue nitrile examination gloves offering durable protection and a comfortable fit.",
     description:
-      "Disposable medical gloves provide a practical barrier for examination, hygiene and care procedures. Suitable for healthcare facilities, laboratories and commercial buyers requiring dependable bulk supply.",
-    image: "/images/products/gloves/main.png",
+      "Our blue nitrile examination gloves are designed for reliable barrier protection across clinical, laboratory and hygiene applications. Latex-free and puncture-resistant, they provide strong grip and dexterity for extended institutional use.",
+    image: "/images/products/gloves/nitrile-gloves.jpg",
     features: [
-      "Designed for examination and hygiene applications",
-      "Flexible fit for practical handling",
-      "Disposable for single-use clinical workflows",
-      "Available for recurring B2B procurement",
+      "Latex-free nitrile material for reduced allergy risk",
+      "Strong puncture and chemical resistance",
+      "Textured surface for dependable grip and dexterity",
+      "Comfortable fit suitable for extended wear",
     ],
     applications: [
-      "Medical examination and patient care",
-      "Laboratory handling",
-      "Hygiene and sanitation tasks",
+      "Hospitals, clinics and medical examination",
+      "Diagnostic and research laboratories",
+      "Dental, pharmacy and hygiene workflows",
     ],
     packaging:
-      "Standard boxed packing for institutional distribution. Size assortments available on request.",
-    moq: "Available on enquiry",
+      "Standard boxed packing suitable for bulk institutional procurement. Size assortments (S, M, L, XL) available on request.",
+    moq: "Available on enquiry — bulk supply supported",
   },
   {
     id: 4,
@@ -200,6 +200,34 @@ export const products = [
       "Pharmacy and healthcare retail",
     ],
     packaging: "Individual and multi-pack options available on enquiry.",
+    moq: "Available on enquiry",
+  },
+ 
+  {
+    id: 6,
+    slug: "disposable-medical-gloves",
+    name: "Disposable Medical Gloves",
+    category: "Medical Gloves",
+    categorySlug: "medical-gloves",
+    featured: true,
+    shortDescription:
+      "Protective disposable gloves for healthcare, hygiene and examination applications.",
+    description:
+      "Disposable medical gloves provide a practical barrier for examination, hygiene and care procedures. Suitable for healthcare facilities, laboratories and commercial buyers requiring dependable bulk supply.",
+    image: "/images/products/gloves/main.png",
+    features: [
+      "Designed for examination and hygiene applications",
+      "Flexible fit for practical handling",
+      "Disposable for single-use clinical workflows",
+      "Available for recurring B2B procurement",
+    ],
+    applications: [
+      "Medical examination and patient care",
+      "Laboratory handling",
+      "Hygiene and sanitation tasks",
+    ],
+    packaging:
+      "Standard boxed packing for institutional distribution. Size assortments available on request.",
     moq: "Available on enquiry",
   },
   // {

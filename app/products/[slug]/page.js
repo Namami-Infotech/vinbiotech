@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Check } from "lucide-react";
 import QuoteCTA from "@/components/QuoteCTA";
 import ProductCard from "@/components/ProductCard";
 import {
@@ -51,7 +52,7 @@ export default async function ProductDetailPage({ params }) {
     <>
       <section className="gradient-mesh pt-28 pb-12 sm:pt-32">
         <div className="container-page grid gap-10 lg:grid-cols-2 lg:gap-14">
-          <div className="relative aspect-square overflow-hidden rounded-[1.75rem] border border-border bg-white shadow-[var(--shadow)]">
+          <div className="relative aspect-square overflow-hidden rounded-xl border border-border bg-white">
             <Image
               src={product.image}
               alt={product.name}
@@ -85,8 +86,8 @@ export default async function ProductDetailPage({ params }) {
               </Link>
             </div>
 
-            <dl className="mt-10 grid gap-4 sm:grid-cols-2">
-              <div className="rounded-2xl border border-border bg-white p-4">
+            <dl className="mt-8 grid gap-6 border-t border-border pt-6 sm:grid-cols-2">
+              <div>
                 <dt className="text-xs font-semibold uppercase tracking-[0.08em] text-muted">
                   Packaging
                 </dt>
@@ -94,7 +95,7 @@ export default async function ProductDetailPage({ params }) {
                   {product.packaging}
                 </dd>
               </div>
-              <div className="rounded-2xl border border-border bg-white p-4">
+              <div>
                 <dt className="text-xs font-semibold uppercase tracking-[0.08em] text-muted">
                   MOQ
                 </dt>
@@ -111,34 +112,38 @@ export default async function ProductDetailPage({ params }) {
         <div className="container-page grid gap-10 lg:grid-cols-2">
           <div>
             <h2 className="text-2xl font-bold text-ink">Key Features</h2>
-            <ul className="mt-5 space-y-3">
+            <ul className="mt-5 space-y-3 border-t border-border pt-5">
               {product.features.map((feature) => (
                 <li
                   key={feature}
-                  className="flex gap-3 rounded-xl border border-border bg-surface-alt/50 px-4 py-3 text-sm text-ink"
+                  className="flex items-start gap-3 text-sm leading-relaxed text-ink"
                 >
-                  <span
-                    className="mt-1 h-2 w-2 shrink-0 rounded-full bg-primary"
+                  <Check
+                    size={17}
+                    strokeWidth={2}
+                    className="mt-0.5 shrink-0 text-primary"
                     aria-hidden="true"
                   />
-                  {feature}
+                  <span>{feature}</span>
                 </li>
               ))}
             </ul>
           </div>
           <div>
             <h2 className="text-2xl font-bold text-ink">Applications</h2>
-            <ul className="mt-5 space-y-3">
+            <ul className="mt-5 space-y-3 border-t border-border pt-5">
               {product.applications.map((application) => (
                 <li
                   key={application}
-                  className="flex gap-3 rounded-xl border border-border bg-surface-alt/50 px-4 py-3 text-sm text-ink"
+                  className="flex items-start gap-3 text-sm leading-relaxed text-ink"
                 >
-                  <span
-                    className="mt-1 h-2 w-2 shrink-0 rounded-full bg-accent"
+                  <Check
+                    size={17}
+                    strokeWidth={2}
+                    className="mt-0.5 shrink-0 text-accent"
                     aria-hidden="true"
                   />
-                  {application}
+                  <span>{application}</span>
                 </li>
               ))}
             </ul>

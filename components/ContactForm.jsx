@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
+import { AlertCircle, CheckCircle2, Loader2 } from "lucide-react";
 import { products } from "@/data/products";
 
 const initialState = {
@@ -62,12 +63,25 @@ export default function ContactForm() {
 
   if (submitted) {
     return (
-      <div className="card-surface p-8 text-center sm:p-10" role="status">
-        <h3 className="text-2xl font-semibold text-ink">Enquiry received</h3>
-        <p className="mt-3 text-muted">
-          Thank you for contacting vinbiotech. Your enquiry has been sent to our
-          team, and we will be in touch soon.
+      <div className="card-surface p-8 text-left sm:p-10" role="status">
+        <div className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-primary-soft text-primary">
+          <CheckCircle2 size={22} strokeWidth={1.75} aria-hidden="true" />
+        </div>
+        <h3 className="mt-4 text-xl font-semibold text-ink">Enquiry received</h3>
+        <p className="mt-2 max-w-md text-sm leading-relaxed text-muted">
+          Thank you for contacting vinbiotech. Our team has received your
+          enquiry and will respond with availability and pricing details shortly.
         </p>
+        <button
+          type="button"
+          onClick={() => {
+            setForm(initialState);
+            setSubmitted(false);
+          }}
+          className="btn-secondary focus-ring mt-6 text-sm"
+        >
+          Send Another Enquiry
+        </button>
       </div>
     );
   }
@@ -162,16 +176,27 @@ export default function ContactForm() {
       </Field>
 
       {submitError ? (
-        <p className="text-sm text-red-700" role="alert">
-          {submitError}
-        </p>
+        <div
+          className="flex items-start gap-2.5 rounded-lg border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700"
+          role="alert"
+        >
+          <AlertCircle size={18} strokeWidth={1.75} className="mt-0.5 shrink-0" aria-hidden="true" />
+          <span>{submitError}</span>
+        </div>
       ) : null}
       <button
         type="submit"
         className="btn-primary focus-ring w-full sm:w-auto"
         disabled={isSubmitting}
       >
-        {isSubmitting ? "Sending…" : "Send Enquiry"}
+        {isSubmitting ? (
+          <>
+            <Loader2 size={16} strokeWidth={2} className="animate-spin" aria-hidden="true" />
+            Sending…
+          </>
+        ) : (
+          "Send Enquiry"
+        )}
       </button>
     </form>
   );

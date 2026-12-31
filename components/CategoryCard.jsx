@@ -12,7 +12,7 @@ export default function CategoryCard({ category, index = 0 }) {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.25 }}
       transition={{ duration: 0.45, delay: index * 0.06, ease: "easeOut" }}
-      className="group card-surface overflow-hidden transition-all duration-300 hover:-translate-y-1.5 hover:border-primary/40 hover:shadow-[0_18px_40px_rgba(12,107,122,0.12)]"
+      className="group card-surface overflow-hidden transition-colors duration-200 hover:border-primary/50"
     >
       <div className="relative aspect-[4/3] overflow-hidden bg-surface-alt">
         <Image

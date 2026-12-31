@@ -15,33 +15,33 @@ export default function WhyChooseUs({ items }) {
   return (
     <section id="why-vinbiotech" className="section-pad bg-white">
       <div className="container-page">
-        <div className="mx-auto max-w-2xl text-center">
+        <div className="max-w-2xl">
           <span className="section-eyebrow">Why vinbiotech</span>
-          <h2 className="mt-4 text-3xl font-bold text-ink sm:text-4xl">
-            Built for Professional B2B Healthcare Supply
+          <h2 className="mt-2 text-3xl font-bold text-ink sm:text-4xl">
+            Why Choose Us
           </h2>
-          <p className="mt-4 text-muted">
-            A practical partner for buyers who need quality products, clear
-            communication and dependable fulfilment.
+          <p className="mt-3 text-muted">
+            A dependable partner for quality products, clear communication, and
+            consistent fulfilment.
           </p>
         </div>
 
-        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {items.map((item, index) => {
             const Icon = icons[item.icon] || ShieldCheck;
             return (
               <motion.article
                 key={item.title}
-                initial={{ opacity: 0, y: 28 }}
+                initial={{ opacity: 0, y: 18 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.3 }}
-                transition={{ duration: 0.4, delay: index * 0.07 }}
-                className="card-surface p-6 transition-all duration-300 hover:-translate-y-1 hover:border-primary/35"
+                transition={{ duration: 0.35, delay: index * 0.05 }}
+                className="border-t border-border pt-6"
               >
-                <div className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-primary-soft text-primary">
-                  <Icon size={22} strokeWidth={1.75} aria-hidden="true" />
+                <div className="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-primary-soft text-primary">
+                  <Icon size={20} strokeWidth={1.75} aria-hidden="true" />
                 </div>
-                <h3 className="mt-5 text-xl font-semibold text-ink">
+                <h3 className="mt-4 text-lg font-semibold text-ink">
                   {item.title}
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted">

@@ -31,7 +31,8 @@ export default function ContactPage() {
           <aside className="card-surface h-fit space-y-5 p-6 sm:p-8">
             <h2 className="text-xl font-semibold text-ink">Contact Details</h2>
             <p className="text-sm text-muted">
-              Placeholder details are configurable in <code>data/site.js</code>.
+              Reach our sales team directly for product specifications, samples,
+              and institutional pricing.
             </p>
             <ContactItem label="Email" value={contact.email} />
             <ContactItem label="Phone" value={contact.phone} />

@@ -15,7 +15,7 @@ export default function AboutPreview({ stats }) {
           transition={{ duration: 0.5 }}
           className="relative"
         >
-          <div className="relative aspect-[4/3] overflow-hidden rounded-[1.75rem] border border-border shadow-[var(--shadow)]">
+          <div className="relative aspect-[4/3] overflow-hidden rounded-xl border border-border">
             <Image
               src="/images/about/supply-environment.png"
               alt="Modern healthcare medical supply environment"
@@ -33,8 +33,8 @@ export default function AboutPreview({ stats }) {
           transition={{ duration: 0.5 }}
         >
           <span className="section-eyebrow">About Us</span>
-          <h2 className="mt-4 text-3xl font-bold text-ink sm:text-4xl">
-            Healthcare Products You Can Rely On
+          <h2 className="mt-2 text-3xl font-bold text-ink sm:text-4xl">
+            About Vinbiotech
           </h2>
           <p className="mt-4 text-muted leading-relaxed">
             vinbiotech focuses on supplying healthcare, medical, hygiene and
@@ -47,7 +47,7 @@ export default function AboutPreview({ stats }) {
             hygiene requirements.
           </p>
 
-          <div className="mt-8 grid grid-cols-2 gap-3">
+          <div className="mt-8 grid grid-cols-2 gap-6">
             {stats.map((stat, index) => (
               <StatCard key={stat.label} stat={stat} index={index} />
             ))}
@@ -68,7 +68,7 @@ function StatCard({ stat, index }) {
       initial={{ opacity: 0, y: 16 }}
       animate={inView ? { opacity: 1, y: 0 } : {}}
       transition={{ duration: 0.4, delay: index * 0.08 }}
-      className="rounded-2xl border border-border bg-surface-alt/70 p-4"
+      className="border-t border-border pt-4"
     >
       <p className="text-lg font-semibold text-primary sm:text-xl">
         {stat.label}

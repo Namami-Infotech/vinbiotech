@@ -8,9 +8,9 @@ export const siteConfig = {
   url: "https://vinbiotech.com",
   contact: {
     // email: "pradeepmishra9627@gmail.com",
-    email: "Vinbiotechdel@gmail.com",
+    email: "vinbiotechdel@gmail.com",
     phone: "+91 87005 76492",
-    address: "DPT - 303, DLF Prime Tower,Okhla Phase - 1, New Delhi - 110020",
+    address: "DPT - 303, DLF Prime Tower, Okhla Phase - 1, New Delhi - 110020",
     businessHours: "Monday – Saturday, 9:00 AM – 6:00 PM IST",
   },
   social: {

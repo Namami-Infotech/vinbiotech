@@ -16,9 +16,13 @@ export default function Footer() {
     <footer className="border-t border-border bg-ink text-white">
       <div className="container-page grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-4">
         <div>
-          <Link href="/" aria-label="vinbiotech home">
+          <Link
+            href="/"
+            aria-label="vinbiotech home"
+            className="inline-block rounded-md bg-white px-2.5 py-1.5"
+          >
             <Image
-              src="/images/logo/vinbiotech2.png"
+              src="/images/logo/vinbiotech-logo.jpg"
               alt={siteConfig.name}
               width={150}
               height={38}

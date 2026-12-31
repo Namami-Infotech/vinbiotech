@@ -16,8 +16,8 @@ export default function AboutPage() {
         <div className="container-page grid items-center gap-10 lg:grid-cols-2">
           <div>
             <span className="section-eyebrow">About vinbiotech</span>
-            <h1 className="mt-4 text-4xl font-bold text-ink sm:text-5xl">
-              Healthcare Products You Can Rely On
+            <h1 className="mt-3 text-4xl font-bold text-ink sm:text-5xl">
+              About Vinbiotech
             </h1>
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-muted">
               vinbiotech is a B2B supplier focused on medical, healthcare,
@@ -33,7 +33,7 @@ export default function AboutPage() {
               </Link>
             </div>
           </div>
-          <div className="relative aspect-[4/3] overflow-hidden rounded-[1.75rem] border border-border shadow-[var(--shadow)]">
+          <div className="relative aspect-[4/3] overflow-hidden rounded-xl border border-border">
             <Image
               src="/images/about/supply-environment.png"
               alt="Modern healthcare medical supply environment"
@@ -63,18 +63,18 @@ export default function AboutPage() {
                 institutional and commercial buyers.
               </p>
               <p>
-                Company history, facility details and certifications can be
-                added here once confirmed. Until then, contact our team for
-                product information and bulk requirements.
+                Our team supports procurement managers, clinics, and
+                distribution partners with responsive enquiry handling, clear
+                product documentation, and dependable bulk fulfilment.
               </p>
             </div>
           </div>
 
-          <div className="grid grid-cols-2 gap-3 content-start">
+          <div className="grid grid-cols-2 gap-6 content-start">
             {aboutStats.map((stat) => (
               <div
                 key={stat.label}
-                className="rounded-2xl border border-border bg-surface-alt/70 p-4"
+                className="border-t border-border pt-4"
               >
                 <p className="text-lg font-semibold text-primary sm:text-xl">
                   {stat.label}

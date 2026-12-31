@@ -12,7 +12,7 @@ export default function ProductCard({ product, index = 0 }) {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.2 }}
       transition={{ duration: 0.4, delay: index * 0.05, ease: "easeOut" }}
-      className="group card-surface flex h-full flex-col overflow-hidden transition-all duration-300 hover:-translate-y-1.5 hover:border-primary/35 hover:shadow-[0_18px_40px_rgba(12,107,122,0.12)]"
+      className="group card-surface flex h-full flex-col overflow-hidden transition-colors duration-200 hover:border-primary/50"
     >
       <div className="relative aspect-[4/3] overflow-hidden bg-surface-alt">
         <Image
@@ -34,18 +34,19 @@ export default function ProductCard({ product, index = 0 }) {
         <div className="mt-5 flex flex-wrap gap-2">
           <Link
             href={`/products/${product.slug}`}
-            className="focus-ring inline-flex items-center gap-2 rounded-full border border-border bg-white px-4 py-2 text-sm font-semibold text-ink transition-colors hover:border-primary hover:text-primary"
+            className="focus-ring inline-flex items-center gap-1.5 rounded-[0.625rem] border border-border bg-white px-3.5 py-2 text-sm font-semibold text-ink transition-colors hover:border-primary hover:text-primary active:scale-[0.98]"
           >
             View Details
             <ArrowRight
               size={15}
-              className="transition-transform duration-300 group-hover:translate-x-1"
+              strokeWidth={1.75}
+              className="transition-transform duration-200 group-hover:translate-x-0.5"
               aria-hidden="true"
             />
           </Link>
           <Link
             href={`/contact?product=${encodeURIComponent(product.name)}`}
-            className="focus-ring inline-flex items-center rounded-full bg-primary px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-primary-dark"
+            className="focus-ring inline-flex items-center rounded-[0.625rem] bg-primary px-3.5 py-2 text-sm font-semibold text-white transition-colors hover:bg-primary-dark active:scale-[0.98]"
           >
             Request Quote
           </Link>
